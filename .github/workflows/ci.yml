@@ -14,6 +14,7 @@ permissions:
 
 jobs:
   check:
+    name: check
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -59,6 +60,7 @@ jobs:
 
   # E2E is heavy (browser), so it's split into its own job. Not part of pre-push / check.
   e2e:
+    name: e2e
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -94,6 +96,7 @@ jobs:
         run: just e2e
 
   rust:
+    name: rust
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
@@ -116,6 +119,7 @@ jobs:
         run: just check-rust
 
   native-e2e:
+    name: native-e2e
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
@@ -157,8 +161,6 @@ jobs:
           path: test-results/native-e2e
           if-no-files-found: warn
 
-  # The one status check branch protection requires,
-  # named the same in every P4suta repository.
   # It passes only when every job it needs succeeded or was skipped.
   required:
     name: required
