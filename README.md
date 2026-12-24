@@ -14,7 +14,7 @@ Install [mise](https://mise.jdx.dev/) and the Windows build requirements in the 
 There is no published release yet.
 
 ```sh
-git clone https://github.com/P4suta/photo-diary.git
+git clone https://github.com/34dipity/photo-diary.git
 cd photo-diary
 mise install
 mise x -- just setup
