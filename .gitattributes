@@ -23,3 +23,6 @@ justfile text eol=lf
 *.webp binary
 *.jpg  binary
 *.jpeg binary
+
+/Cargo.lock     linguist-generated
+/pnpm-lock.yaml linguist-generated

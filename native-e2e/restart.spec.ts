@@ -111,7 +111,7 @@ describe('photo-diary native restart', () => {
     const eventBandSelector =
       '[data-testid="calendar-event-band"][aria-label="Event: Native multi-night event"]'
     // The month's rows arrive over IPC after the header has switched.
-    await (await browser.$(eventBandSelector)).waitForExist()
+    await browser.$$(eventBandSelector)[0].waitForExist()
     const eventBands = await browser.$$(eventBandSelector)
     expect(eventBands).toHaveLength(2)
 
