@@ -1,7 +1,11 @@
 overrides:
   '@stryker-mutator/core>minimatch': 11.0.30
-  '@wdio/native-utils': 2.8.1
+  '@wdio/config>glob': 15.0.19
+  'mocha>glob': 15.0.19
+  'mocha>minimatch': 11.0.30
+  'readdir-glob>minimatch': 11.0.30
   'typed-rest-client>qs': 6.17.1
+  'webdriverio>cheerio': '-'
 
 allowBuilds:
   edgedriver: false
