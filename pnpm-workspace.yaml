@@ -1,4 +1,5 @@
 overrides:
+  '@stryker-mutator/core>minimatch': 11.0.30
   '@wdio/native-utils': 2.8.1
   'typed-rest-client>qs': 6.17.1
 
